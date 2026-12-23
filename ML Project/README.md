@@ -441,7 +441,7 @@ Real-world financial decision systems require additional considerations such as 
 
 ## 👨‍💻 Author
 
-**Parth Jaiswal**
+**MD SOHAIL ALAM**
 
-B.Tech CSE — AI/ML & Robotics
+B.TECH IT — INFORMATION TECHNOLOGY
 
